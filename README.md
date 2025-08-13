@@ -20,8 +20,11 @@ The Currency Converter is a web application that allows users to convert between
 🛠️ Technologies Used
 
 HTML → Defines the webpage structure.
+
 CSS → Styles and enhances the user experience.
+
 JavaScript → Fetches exchange rates and handles conversions.
+
 Fetch API → Makes API requests to retrieve real-time exchange rates.
 
 🌐 API Endpoint
