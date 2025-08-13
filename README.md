@@ -10,12 +10,15 @@ The Currency Converter is a web application that allows users to convert between
 <img width="1918" height="912" alt="Screenshot 2025-08-13 135553" src="https://github.com/user-attachments/assets/8888341f-8497-4fd5-b4f4-88d9ee645804" />
 
 ✨ Features
+
 ✅ Real-Time Exchange Rates: Fetches updated exchange rates dynamically. ✅ User-Friendly Interface: Simple and intuitive design for easy interaction. ✅ Custom Currency Selection: Users can choose both the base and target currency. ✅ Interactive UI Elements: Flags displayed next to selected currencies. ✅ Fast & Lightweight: No additional dependencies, just HTML, CSS, and JavaScript.
 
 📂 Files Overview
+
 📜 index.html → Structure of the web page, including input fields and dropdowns. 🎨 style.css → Styles the UI for a modern and responsive look. 🛠️ codes.js → Contains functions to fetch exchange rates and update the UI. ⚡ app.js → Handles user interactions and conversion logic.
 
 🛠️ Technologies Used
+
 HTML → Defines the webpage structure.
 CSS → Styles and enhances the user experience.
 JavaScript → Fetches exchange rates and handles conversions.
